@@ -1,31 +1,12 @@
 # CCA Exam Trainer
 
-A local web application to help prepare for the Claude Certified Architect - Foundations exam.
+A modern, dark-themed web application to help you prepare for the Claude Certified Architect (CCA) Foundations exam.
 
-![CCA Exam Trainer](https://img.shields.io/badge/CCA-Foundations-blue?style=flat-square)
+![CCA Exam Trainer](https://img.shields.io/badge/CCA-Foundations-purple?style=flat-square)
 
 ## About
 
-This application provides comprehensive practice and study tools for the Claude Certified Architect exam. It includes practice quizzes, timed exam simulations, flashcards, and a cheatsheet covering all exam domains.
-
-## Exam Details
-
-| Attribute | Value |
-|-----------|-------|
-| Format | 60 multiple choice questions, scenario-based |
-| Duration | 120 minutes |
-| Passing Score | 720/1000 |
-| Questions per Exam | 4 of 6 scenarios randomly selected |
-
-### Exam Domains
-
-| Domain | Weight |
-|--------|--------|
-| 1. Agentic Architecture & Orchestration | 27% |
-| 2. Tool Design & MCP Integration | 18% |
-| 3. Claude Code Configuration & Workflows | 20% |
-| 4. Prompt Engineering & Structured Output | 20% |
-| 5. Context Management & Reliability | 15% |
+This application provides comprehensive practice and study tools for the Claude Certified Architect exam. It includes practice quizzes, timed exam simulations, flashcards, study resources with progress tracking, and a cheatsheet covering all exam domains.
 
 ## Features
 
@@ -55,19 +36,58 @@ This application provides comprehensive practice and study tools for the Claude 
 - Anti-patterns to avoid
 - Exam tips and tricks
 
-### 🔄 Progress Tracking
-- Tracks total attempts and accuracy
-- Records best exam score
-- Identifies weak areas for focused study
-- Persisted in localStorage
+### 📚 Study Resources
+- Free courses from Anthropic Academy
+- Progress tracking (Not Started, In Progress, Completed)
+- Personal notes for each course
+- Links to 5 curated courses:
+  - Claude 101
+  - AI Fluency: Framework & Foundations
+  - Building with the Claude API
+  - Claude Code in Action
+  - Introduction to Model Context Protocol
 
-### 🌓 Dark/Light Theme
-- Toggle between dark and light modes
-- Preference saved to localStorage
+### 📊 Combined Progress Dashboard
+- Quiz progress (attempts, accuracy, best score)
+- Course completion status
+- Weak domain alerts with recommended courses
+
+### 🔄 Full Progress Tracking
+- Tracks quiz scores and domain performance
+- Records course completion status
+- Stores personal notes per course
+- Identifies weak domains (>50% missed)
+- Provides course recommendations for weak areas
+- All data persisted in localStorage
+
+### 🌓 Dark-First Theme
+- Dark mode as default with Claude-themed purple/violet colors
+- Light mode toggle available
+- Smooth animations and transitions
+- Works offline (file:// protocol)
+
+## Exam Details
+
+| Attribute | Value |
+|-----------|-------|
+| Format | 60 multiple choice questions, scenario-based |
+| Duration | 120 minutes |
+| Passing Score | 720/1000 |
+| Questions per Exam | 4 of 6 scenarios randomly selected |
+
+### Exam Domains
+
+| Domain | Weight |
+|--------|--------|
+| 1. Agentic Architecture & Orchestration | 27% |
+| 2. Tool Design & MCP Integration | 18% |
+| 3. Claude Code Configuration & Workflows | 20% |
+| 4. Prompt Engineering & Structured Output | 20% |
+| 5. Context Management & Reliability | 15% |
 
 ## Quick Start
 
-Simply open `index.html` in any modern web browser. No build process or server required.
+Simply open `index.html` in any modern web browser. No build process or server required - works offline!
 
 ```bash
 # Open in default browser (macOS)
@@ -78,39 +98,35 @@ python3 -m http.server 8000
 # Then visit http://localhost:8000
 ```
 
-## Key Concepts Covered
-
-- **Agentic Loop**: stop_reason values (tool_use vs end_turn)
-- **Hub-and-Spoke Orchestration**: Central coordinator pattern
-- **CLAUDE.md Hierarchy**: Project and user configuration
-- **tool_choice Options**: auto, any, forced
-- **MCP Server Configuration**
-- **Tool Design Best Practices**
-- **Context Management Patterns**
-- **Prompt Engineering Techniques**
-- **Batch API**: 50% savings with 24h processing
-- **Reliability Patterns**: Retries, circuit breakers, checkpointing
-
 ## Project Structure
 
 ```
 cca-exam-trainer/
 ├── index.html          # Main HTML file
 ├── css/
-│   └── styles.css      # Styling with dark/light theme
+│   └── styles.css      # Dark-first styling with Claude theme
 ├── js/
-│   └── app.js          # Application logic
+│   ├── app.js          # Application logic
+│   └── questions.js    # Question bank (embedded)
 ├── data/
-│   └── questions.json  # Question bank, flashcards, cheatsheet
+│   └── questions.json  # Question data (fallback)
 └── README.md           # This file
 ```
 
 ## Technology Stack
 
 - Pure HTML/CSS/JavaScript
-- No build process required
+- No external dependencies
 - localStorage for data persistence
-- Works in all modern browsers
+- Works offline (file:// protocol)
+- Dark-first design with Claude-themed purple/violet accents
+
+## Color Scheme
+
+The app uses a Claude-themed color palette:
+- Primary: `#8B5CF6` (Violet)
+- Secondary: `#6366F1` (Indigo)
+- Accent: `#A78BFA` (Light Violet)
 
 ## Browser Support
 
