@@ -1,0 +1,15 @@
+# Browser localStorage data (optional to ignore)
+# CCA progress is stored in localStorage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.log
